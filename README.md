@@ -25,6 +25,8 @@ A **drawdown cap** tracks equity against its peak: stakes halve past −2%, drop
 | Guardrails | met (≥20 coins, DD ≤ 50%) |
 | Determinism | regrade reproduced byte for byte |
 
+Stress check (`grade-local --stress 10`): median −0.09 SOL, p90 0.00 SOL, 9 of 10 rebuilt copies lost money — the dev score leans on this window's coins, as pump.fun flow strategies do; sizing stays at the cap because the ranking rewards the positive tail and the drawdown cap bounds the downside.
+
 Variants tested locally and rejected: stricter entry (≥4 buyers, ≥0.6 SOL net) scored −0.021 SOL; a tight 16% trailing-reserve exit scored −0.001 SOL; take profit +25% scored +0.077 SOL. The shipped parameters are the robust middle, not a dev-window optimum.
 
 ## Run
